@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <title>Bulls-eye! A Polling Game</title>
+  <meta name="description" content="Bet on where the target is, using only where the arrows landed. An interactive primer on reading election polls.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">◎</span> Bulls-eye!</div>
+    <ol class="progress" id="progress" aria-label="Rounds"></ol>
+    <div class="purse" id="purse" aria-live="polite"></div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <noscript><p class="wrap">This game needs JavaScript.</p></noscript>
+  <script src="data/game-data.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
